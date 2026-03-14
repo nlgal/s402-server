@@ -1,0 +1,22 @@
+{
+  "name": "s402-btc-api-server",
+  "version": "1.0.0",
+  "description": "Pay-per-use API server earning BTC via S402 + Spark Network",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "setup-wallet": "node src/setup-wallet.js"
+  },
+  "dependencies": {
+    "@buildonspark/spark-sdk": "^0.1.24",
+    "express": "^4.18.2",
+    "dotenv": "^16.4.5",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
